@@ -75,11 +75,12 @@
 
 <br>
 
-<!--## 📈 Contribution Activity
+## 📈 Contribution Activity
 
 <div align="center">
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=SanjanaReddy-2007&theme=react-dark&bg_color=1a0b2e&color=ff8fd6&line=ff6ec7&point=ffffff&area=true&hide_border=true" alt="Contribution activity graph" width="100%">
 </div>
+
 
 <br>
 
@@ -88,17 +89,22 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-snake.svg" />
-  <img alt="GitHub Contribution Snake"
-    src="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-snake.svg" />
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/SanjanaReddy-2007/SanjanaReddy-2007/output/github-snake-dark.svg" />
+
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/SanjanaReddy-2007/SanjanaReddy-2007/output/github-snake.svg" />
+
+  <img
+    alt="Sanjana's GitHub Contribution Snake"
+    src="https://raw.githubusercontent.com/SanjanaReddy-2007/SanjanaReddy-2007/output/github-snake.svg"
+    width="100%" />
 </picture>
 
-<sub>Generated daily by <code>github-snake.yml</code> from live contribution data — see setup note below.</sub>
+</div>
 
-</div>-->
 
 <br>
 
