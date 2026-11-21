@@ -88,9 +88,12 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SanjanaReddy-2007/SanjanaReddy-2007/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SanjanaReddy-2007/SanjanaReddy-2007/output/github-snake.svg">
-  <img src="https://raw.githubusercontent.com/SanjanaReddy-2007/SanjanaReddy-2007/output/github-snake.svg" alt="Contribution snake animation" width="100%">
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-snake.svg" />
+  <img alt="GitHub Contribution Snake"
+    src="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-snake.svg" />
 </picture>
 
 <sub>Generated daily by <code>github-snake.yml</code> from live contribution data — see setup note below.</sub>
